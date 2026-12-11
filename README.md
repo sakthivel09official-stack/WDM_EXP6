@@ -1,5 +1,7 @@
 ### EX6 Information Retrieval Using Vector Space Model in Python
-### DATE: 
+### NAME:SAKTHIVEL B
+
+### REG NO:212225230240
 ### AIM: To implement Information Retrieval Using Vector Space Model in Python.
 ### Description: 
 <div align = "justify">
@@ -73,5 +75,8 @@ sklearn to demonstrate Information Retrieval using the Vector Space Model.
     print("The highest rank cosine score is:", highest_rank_score)
 
 ### Output:
+<img width="520" height="252" alt="Screenshot 2026-12-02 210634" src="https://github.com/user-attachments/assets/5ea37742-6948-4234-80f6-0a05031dea00" />
+
 
 ### Result:
+Thus Information Retrieval Using Vector Space Model in Python is implemented.
